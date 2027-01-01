@@ -53,7 +53,7 @@
 | **Research Intern** | NITK Surathkal | July — September 2026 | ![Completed](https://img.shields.io/badge/Completed-1e90ff?style=flat-square&labelColor=0a1628) |
 | **Software Developer Intern** | YathiRai | September 2026 — Present | ![Ongoing](https://img.shields.io/badge/Ongoing-ff2d75?style=flat-square&labelColor=0a1628) |
 | **Software Product Design Intern** | G-System | October 2026 — Present | ![Ongoing](https://img.shields.io/badge/Ongoing-ff2d75?style=flat-square&labelColor=0a1628) |
-| **Software Developer Intern** | HashVault | November 2026 — Present | ![Ongoing](https://img.shields.io/badge/Ongoing-ff2d75?style=flat-square&labelColor=0a1628) |
+
 
 </div>
 
